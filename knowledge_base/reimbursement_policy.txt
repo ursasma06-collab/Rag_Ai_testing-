@@ -1,0 +1,6 @@
+Company Reimbursement Policy
+ 
+Employees can claim approved business expenses.
+Meal expenses are reimbursable up to 500 INR per day.
+Travel expenses must be supported by valid receipts.
+Claims must be submitted within 30 days of the expense date.

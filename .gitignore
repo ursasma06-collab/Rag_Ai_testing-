@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+chroma_db/
+reports/*.json
+reports/*.html
+reports/*.md
+reports/evidence/*.png
